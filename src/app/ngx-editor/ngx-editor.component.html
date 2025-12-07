@@ -1,0 +1,10 @@
+<form #form="ngForm" (ngSubmit)="save()">
+  <button type="submit">저장</button>
+  <ngx-editor-menu [editor]="editor"></ngx-editor-menu>
+  <ngx-editor
+    [editor]="editor"
+    [(ngModel)]="content"
+    [ngModelOptions]="{ standalone: true }"
+    placeholder="내용을 입력하세요"
+  ></ngx-editor>
+</form>
